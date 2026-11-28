@@ -1,0 +1,9 @@
+# Fictional training data only. Documentation IP ranges are used.
+2026-11-28T09:00:00Z source_ip=203.0.113.10 event=FAILED_LOGIN user=vinay.demo
+2026-11-28T09:01:00Z source_ip=203.0.113.10 event=FAILED_LOGIN user=vinay.demo
+2026-11-28T09:02:00Z source_ip=203.0.113.10 event=FAILED_LOGIN user=vinay.demo
+2026-11-28T09:03:00Z source_ip=203.0.113.10 event=FAILED_LOGIN user=vinay.demo
+2026-11-28T09:04:00Z source_ip=203.0.113.10 event=FAILED_LOGIN user=vinay.demo
+2026-11-28T09:05:00Z source_ip=198.51.100.22 event=SUCCESSFUL_LOGIN user=student.demo
+2026-11-28T09:06:00Z source_ip=198.51.100.22 event=MFA_CHALLENGE user=student.demo
+2026-11-28T09:07:00Z source_ip=192.0.2.44 event=FAILED_LOGIN user=sample.user
